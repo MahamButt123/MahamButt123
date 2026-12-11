@@ -6,4 +6,3 @@ I am a Information Technology student passionate about web development and build
 - 💻 **Skills:** HTML, CSS, Tailwind CSS, JavaScript, React.js, Node.js
 - 🌱 **Goals:** Building real-world projects and contributing to open-source
 - 📫 **How to reach me:** maham.siddique.butt@gmail.com
--
